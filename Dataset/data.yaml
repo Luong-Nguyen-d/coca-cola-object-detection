@@ -1,0 +1,8 @@
+path: ./Dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: coca_cola_500ml
