@@ -5,4 +5,4 @@ val: images/val
 test: images/test
 
 names:
-  0: coca_cola_500ml
+  0: ori_coca_cola_500ml
