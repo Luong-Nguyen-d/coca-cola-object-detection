@@ -1,0 +1,15 @@
+# Dataset - shared via Google Drive, do not push
+data/
+*.zip
+
+# Python environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Trained models (submitted separately, large files)
+*.keras
+*.h5
+
+# OS junk files
+.DS_Store
