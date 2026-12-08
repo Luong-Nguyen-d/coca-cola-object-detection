@@ -1,0 +1,27 @@
+# Dataset & Data files
+Dataset/
+*.zip
+*.tar.gz
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# YOLO training outputs (nếu muốn giữ lại runs/ thì xóa dòng dưới)
+runs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python & Virtual Environments
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/

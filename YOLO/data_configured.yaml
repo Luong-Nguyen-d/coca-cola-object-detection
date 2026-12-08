@@ -1,0 +1,6 @@
+path: /home/duymac/deep_learning/coca-cola-object-detection/Dataset
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: ori_coca_cola_500ml
